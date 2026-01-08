@@ -205,7 +205,7 @@ drawwin(void) {
 
 	if (pprompt) {
 		drw_setscheme(drw, scheme[SchemePrompt]);
-		drw_text(drw, x, 0, ppromptw, bh, lrpad / 2, pprompt, 0);
+		drw_text(drw, x - 30, 0, ppromptw, bh, lrpad / 2, pprompt, 0);
 		x += ppromptw;
 	}
 
