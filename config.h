@@ -10,12 +10,12 @@ static int min_lineheight = 8;
 
 static const char *asterisk = "*";
 static const char *fonts[] = {
-	"monospace:size=10"
+	"NotoSansMono:style=Medium:size=9"
 };
 static const char *prompt = NULL;
 static const char *colors[SchemeLast][4] = {
-	[SchemePrompt] = { "#bbbbbb", "#222222" },
-	[SchemeNormal] = { "#bbbbbb", "#222222" },
+	[SchemePrompt] = { "#bbbbbb", "#000000" },
+	[SchemeNormal] = { "#bbbbbb", "#000000" },
 	[SchemeSelect] = { "#eeeeee", "#005577" },
-	[SchemeDesc]   = { "#bbbbbb", "#222222" }
+	[SchemeDesc]   = { "#bbbbbb", "#000000" }
 };
